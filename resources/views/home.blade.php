@@ -80,7 +80,7 @@ Dashboard <br>
 
 <span class="text-primary">
 
-Penyewaan Sepeda CI/CD
+Penyewaan Sepeda Ci/CD
 
 </span>
 
